@@ -9,6 +9,7 @@
 dashboard/backend/.venv
 dashboard/backend/*.db*
 dashboard/backend/broker.log
+dashboard/backend/broker.err.log
 __pycache__/
 .pytest_cache/
 node_modules/

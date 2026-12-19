@@ -28,6 +28,18 @@ Satu perintah ini menyiapkan semuanya: environment Python, build dashboard (bila
 
 Jika Mosquitto sudah berjalan di port 1883, script memakainya alih-alih broker bawaan. Bagian di bawah menjelaskan langkah manualnya.
 
+### Windows (PowerShell)
+
+Butuh **Python 3.11+** (centang "Add to PATH" saat instalasi) dan **Node.js LTS**. Dari folder project:
+
+```powershell
+.\start.ps1          # data asli dari ESP32 via MQTT
+.\start.ps1 mock     # data simulasi, tanpa ESP32
+```
+
+Jika muncul pesan *running scripts is disabled*, jalankan sekali dengan
+`powershell -ExecutionPolicy Bypass -File .\start.ps1`. Saat Windows Firewall bertanya, izinkan Python untuk jaringan **Private** agar ESP32 (port 1883) dan HP (port 8000) bisa terhubung. Jangan lupa mengisi `MQTT_HOST` di `include/config.h` dengan IP laptop Windows (lihat `ipconfig`).
+
 ---
 
 ## 1. Menjalankan dashboard (mock mode)

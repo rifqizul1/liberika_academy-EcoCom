@@ -5,6 +5,7 @@ Usage: python -m app [--host 0.0.0.0] [--port 8000]
 
 import argparse
 import socket
+import sys
 
 import uvicorn
 
@@ -58,7 +59,9 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=8000)
     args = parser.parse_args()
     print(banner(args.host, args.port), flush=True)
-    uvicorn.run("app.main:app", host=args.host, port=args.port)
+    # aiomqtt needs add_reader/add_writer, which the Proactor loop uvicorn picks on Windows lacks.
+    loop = "asyncio:SelectorEventLoop" if sys.platform == "win32" else "auto"
+    uvicorn.run("app.main:app", host=args.host, port=args.port, loop=loop)
 
 
 if __name__ == "__main__":
