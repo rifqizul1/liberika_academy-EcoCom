@@ -4,8 +4,6 @@
 .vscode/launch.json
 .vscode/ipch
 
-# Firmware secrets (copy include/config.example.h)
-include/config.h
 
 # Dashboard
 dashboard/backend/.venv
