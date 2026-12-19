@@ -1,0 +1,4 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+aiomqtt>=2.3
+amqtt>=0.12
