@@ -5,8 +5,8 @@
 #pragma once
 
 // --- Network ---------------------------------------------------------------
-#define WIFI_SSID "rifqizul"
-#define WIFI_PASSWORD "1234554321"
+#define WIFI_SSID "your-wifi-ssid"
+#define WIFI_PASSWORD "your-wifi-password"
 
 #define MQTT_HOST "192.168.1.10"  // IP of the computer running Mosquitto + EcoCom backend
 #define MQTT_PORT 1883

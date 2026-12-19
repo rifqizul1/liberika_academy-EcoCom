@@ -15,3 +15,7 @@ __pycache__/
 .pytest_cache/
 node_modules/
 dashboard/frontend/dist
+
+# Generated tool output (local paths, caches)
+graphify-out/
+.superpowers/
